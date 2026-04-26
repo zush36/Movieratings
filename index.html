@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои рекомендации фильмов</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #222;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .movie {
+            display: flex;
+            margin: 20px 0;
+            padding: 15px;
+            background: #fafafa;
+            border-radius: 8px;
+            gap: 20px;
+        }
+        .poster {
+            width: 130px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+            flex-shrink: 0;
+        }
+        .info h3 {
+            margin: 0 0 10px 0;
+            color: #222;
+        }
+        .info p {
+            margin: 6px 0;
+            color: #555;
+        }
+        .rating {
+            color: #000000;   /* Чёрный цвет рейтинга */
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Мои рекомендации фильмов</h1>
+        <p class="subtitle">Подборка фильмов, которые я очень советую посмотреть</p>
+
+        <div class="movie">
+            <img src="https://upload.wikimedia.org/wikipedia/ru/b/bc/Poster_Inception_film_2010.jpg" class="poster" alt="Inception">
+            <div class="info">
+                <h3>Начало (Inception) — 2010</h3>
+                <p><strong>Жанр:</strong> Научная фантастика, Триллер</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">9.2/10</span></p>
+                <p>Фильм, который заставляет думать даже спустя несколько дней после просмотра.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://image.tmdb.org/t/p/w200/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" class="poster" alt="Interstellar">
+            <div class="info">
+                <h3>Интерстеллар (Interstellar) — 2014</h3>
+                <p><strong>Жанр:</strong> Научная фантастика, Драма</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">9.0/10</span></p>
+                <p>О космосе, времени и любви. Один из самых мощных фильмов Нолана.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/4d80ae81-1fd9-4fb7-8121-697007058cad/1920x" class="poster" alt="Fight Club">
+            <div class="info">
+                <h3>Бойцовский клуб (Fight Club) — 1999</h3>
+                <p><strong>Жанр:</strong> Драма, Триллер</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.8/10</span></p>
+                <p>Классика, которую нужно смотреть хотя бы раз в жизни.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://image.tmdb.org/t/p/w200/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" class="poster" alt="The Matrix">
+            <div class="info">
+                <h3>Матрица (The Matrix) — 1999</h3>
+                <p><strong>Жанр:</strong> Научная фантастика, Экшен</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.7/10</span></p>
+                <p>Фильм, который изменил киноиндустрию.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://i.pinimg.com/736x/bc/79/d8/bc79d81a6290a91dc7500bb518285528.jpg" class="poster" alt="Parasite">
+            <div class="info">
+                <h3>Паразиты (Parasite) — 2019</h3>
+                <p><strong>Жанр:</strong> Триллер, Драма</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.5/10</span></p>
+                <p>Один из лучших фильмов последнего десятилетия.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://avatars.mds.yandex.net/i?id=6f509d198f2041631814c536a4c13774_l-10805306-images-thumbs&n=13" class="poster" alt="Whiplash">
+            <div class="info">
+                <h3>Одержимость (Whiplash) — 2014</h3>
+                <p><strong>Жанр:</strong> Драма, Музыка</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.5/10</span></p>
+                <p>Фильм про музыку, который держит в напряжении до последней секунды.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://image.tmdb.org/t/p/w200/qJ2tW6WMUDux911r6m7haRef0WH.jpg" class="poster" alt="The Dark Knight">
+            <div class="info">
+                <h3>Тёмный рыцарь (The Dark Knight) — 2008</h3>
+                <p><strong>Жанр:</strong> Экшен, Криминал</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">9.0/10</span></p>
+                <p>Лучший супергеройский фильм всех времён.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://ir.ozone.ru/s3/multimedia-1-7/6956153215.jpg" class="poster" alt="La La Land">
+            <div class="info">
+                <h3>Ла-Ла Ленд (La La Land) — 2016</h3>
+                <p><strong>Жанр:</strong> Мюзикл, Романтика, Драма</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.0/10</span></p>
+                <p>Красивый и очень эмоциональный мюзикл.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://avatars.mds.yandex.net/get-mpic/16111726/2a000001991927de27920da6ecf4aebbd264/orig" class="poster" alt="The Godfather">
+            <div class="info">
+                <h3>Крёстный отец (The Godfather) — 1972</h3>
+                <p><strong>Жанр:</strong> Драма, Криминал</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">9.2/10</span></p>
+                <p>Классика мирового кинематографа.</p>
+            </div>
+        </div>
+
+        <div class="movie">
+            <img src="https://ir.ozone.ru/s3/multimedia-u/6699648882.jpg" class="poster" alt="Everything Everywhere">
+            <div class="info">
+                <h3>Всё везде и сразу — 2022</h3>
+                <p><strong>Жанр:</strong> Научная фантастика, Комедия</p>
+                <p><strong>Рейтинг:</strong> <span class="rating">8.5/10</span></p>
+                <p>Безумный, смешной и глубокий фильм.</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Мои личные рекомендации фильмов • 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
